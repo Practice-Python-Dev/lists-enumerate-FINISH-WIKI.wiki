@@ -1,4 +1,1 @@
-Welcome to the lists-enumerate-NEXT wiki!
-
-TODO
-https://www.afternerd.com/blog/python-enumerate/
+Used this as a notepad, but can't delete it ...
